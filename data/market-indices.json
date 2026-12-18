@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:25:04.602877+00:00",
+  "updatedAt": "2026-12-18T00:51:38.077414+00:00",
   "indices": [
     {
       "symbol": "IBOV",
@@ -40,14 +40,14 @@
     {
       "symbol": "NIKKEI",
       "name": "Nikkei 225",
-      "value": "59.766,0",
-      "changePct": 2.93
+      "value": "60.671,0",
+      "changePct": 1.65
     },
     {
       "symbol": "USD/BRL",
       "name": "Dólar",
       "value": "5,66",
-      "changePct": -1.72
+      "changePct": -0.03
     }
   ]
 }
