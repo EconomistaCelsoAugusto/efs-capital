@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T21:07:24.133678+00:00",
+  "updatedAt": "2026-12-19T00:25:13.187584+00:00",
   "indices": [
     {
       "symbol": "IBOV",
       "name": "Ibovespa",
-      "value": "164.963,1",
-      "changePct": -0.18
+      "value": "165.061,4",
+      "changePct": -0.12
     },
     {
       "symbol": "S&P 500",
@@ -46,8 +46,8 @@
     {
       "symbol": "USD/BRL",
       "name": "Dólar",
-      "value": "5,67",
-      "changePct": 0.14
+      "value": "5,66",
+      "changePct": -0.05
     }
   ]
 }
