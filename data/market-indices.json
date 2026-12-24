@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:04:36.817867+00:00",
+  "updatedAt": "2026-12-24T22:47:52.078712+00:00",
   "indices": [
     {
       "symbol": "IBOV",
@@ -46,8 +46,8 @@
     {
       "symbol": "USD/BRL",
       "name": "Dólar",
-      "value": "5,65",
-      "changePct": 0.02
+      "value": "5,64",
+      "changePct": -0.08
     }
   ]
 }
