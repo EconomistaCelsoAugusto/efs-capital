@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-29T04:04:25.898657+00:00",
+  "updatedAt": "2026-12-29T19:24:12.589637+00:00",
   "indices": [
     {
       "symbol": "IBOV",
       "name": "Ibovespa",
-      "value": "166.997,0",
-      "changePct": 0.34
+      "value": "168.790,9",
+      "changePct": 1.15
     },
     {
       "symbol": "S&P 500",
       "name": "S&P 500",
-      "value": "7.419,0",
-      "changePct": -0.16
+      "value": "7.383,1",
+      "changePct": -0.49
     },
     {
       "symbol": "NASDAQ",
       "name": "Nasdaq Composite",
-      "value": "25.090,6",
-      "changePct": -0.38
+      "value": "24.902,2",
+      "changePct": -0.72
     },
     {
       "symbol": "DOW",
       "name": "Dow Jones",
-      "value": "50.481,9",
-      "changePct": -0.11
+      "value": "50.407,2",
+      "changePct": -0.15
     },
     {
       "symbol": "DAX",
       "name": "DAX",
-      "value": "26.454,6",
-      "changePct": 0.53
+      "value": "26.493,6",
+      "changePct": 0.19
     },
     {
       "symbol": "FTSE 100",
       "name": "FTSE 100",
-      "value": "10.938,0",
-      "changePct": 0.29
+      "value": "10.945,5",
+      "changePct": -0.01
     },
     {
       "symbol": "NIKKEI",
       "name": "Nikkei 225",
-      "value": "60.453,7",
-      "changePct": 0.74
+      "value": "60.755,8",
+      "changePct": 1.24
     },
     {
       "symbol": "USD/BRL",
       "name": "Dólar",
-      "value": "5,68",
-      "changePct": 0.11
+      "value": "5,67",
+      "changePct": -0.0
     }
   ]
 }
