@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:15:02.610965+00:00",
+  "updatedAt": "2027-01-01T00:39:04.375457+00:00",
   "indices": [
     {
       "symbol": "IBOV",
@@ -10,20 +10,20 @@
     {
       "symbol": "S&P 500",
       "name": "S&P 500",
-      "value": "7.239,4",
-      "changePct": -1.26
+      "value": "7.265,6",
+      "changePct": -0.9
     },
     {
       "symbol": "NASDAQ",
       "name": "Nasdaq Composite",
-      "value": "24.379,6",
-      "changePct": -1.41
+      "value": "24.493,2",
+      "changePct": -0.95
     },
     {
       "symbol": "DOW",
       "name": "Dow Jones",
-      "value": "49.383,6",
-      "changePct": -1.16
+      "value": "49.520,8",
+      "changePct": -0.88
     },
     {
       "symbol": "DAX",
